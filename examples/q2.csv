@@ -1,0 +1,7 @@
+customer,kind,monthly_amount
+acme,recurring,3000
+bravo,recurring,3500
+charlie,recurring,0
+delta,recurring,1000
+foxtrot,recurring,4000
+foxtrot,one_time,2500
