@@ -1,0 +1,10 @@
+{
+  "name": "arr-movement-bridge",
+  "description": "Elixir project: ARR from billing lines (one-time fees excluded) and an ARR bridge of new, expansion, downgrade and churn between two snapshots.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
