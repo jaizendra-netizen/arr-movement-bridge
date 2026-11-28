@@ -9,7 +9,7 @@ defmodule ArrMovementBridge.MixProject do
       start_permanent: false,
       deps: [],
       description: "ARR from billing lines, and an ARR bridge (new, expansion, downgrade, churn) between two snapshots.",
-      package: [licenses: ["MIT"], links: %{"Glossary page" => "https://www.onegtmlab.dev/glossary/annual-recurring-revenue"}]
+      package: [licenses: ["MIT"], links: %{"GitHub" => "https://github.com/jaizendra-netizen/arr-movement-bridge", "Glossary page" => "https://www.onegtmlab.dev/glossary/annual-recurring-revenue"}]
     ]
   end
 
